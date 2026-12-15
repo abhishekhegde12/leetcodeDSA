@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1331-rank-transform-of-an-array](https://github.com/abhishekhegde12/leetcodeDSA/tree/master/1331-rank-transform-of-an-array) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/abhishekhegde12/leetcodeDSA/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1833-maximum-ice-cream-bars](https://github.com/abhishekhegde12/leetcodeDSA/tree/master/1833-maximum-ice-cream-bars) |
+| [1992-find-all-groups-of-farmland](https://github.com/abhishekhegde12/leetcodeDSA/tree/master/1992-find-all-groups-of-farmland) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/abhishekhegde12/leetcodeDSA/tree/master/2161-partition-array-according-to-given-pivot) |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/abhishekhegde12/leetcodeDSA/tree/master/2812-find-the-safest-path-in-a-grid) |
 | [2948-make-lexicographically-smallest-array-by-swapping-elements](https://github.com/abhishekhegde12/leetcodeDSA/tree/master/2948-make-lexicographically-smallest-array-by-swapping-elements) |
@@ -82,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Breadth-First Search
 |  |
 | ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/abhishekhegde12/leetcodeDSA/tree/master/1992-find-all-groups-of-farmland) |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/abhishekhegde12/leetcodeDSA/tree/master/2812-find-the-safest-path-in-a-grid) |
 | [3310-remove-methods-from-project](https://github.com/abhishekhegde12/leetcodeDSA/tree/master/3310-remove-methods-from-project) |
 ## Union-Find
@@ -96,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/abhishekhegde12/leetcodeDSA/tree/master/1992-find-all-groups-of-farmland) |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/abhishekhegde12/leetcodeDSA/tree/master/2812-find-the-safest-path-in-a-grid) |
 ## Enumeration
 |  |
@@ -105,6 +108,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/abhishekhegde12/leetcodeDSA/tree/master/1992-find-all-groups-of-farmland) |
 | [3310-remove-methods-from-project](https://github.com/abhishekhegde12/leetcodeDSA/tree/master/3310-remove-methods-from-project) |
 ## Graph Theory
 |  |
